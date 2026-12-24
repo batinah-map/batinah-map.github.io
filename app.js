@@ -160,7 +160,7 @@ const far1=p=>{if(S.ref=='me'&&S.me)return kmt(hav(S.me,p));return''};
 function drawPins(){pins.clearLayers();const sid=S.sel?.k=='p'?S.sel.id:null,seen=new Set,tm=S.mode=='trips'&&!S.sel,one=tm&&S.kind!='all';
  const add=(p,s,big,dim)=>{if(!p.p||seen.has(p.id))return;seen.add(p.id);const on=p.id==sid,k=pi(p),r=rt(S.home,p.id);
   pins.addLayer(tip(mk(p.p,`<span class="pin ${big?'big':tier(p)} ${k=='air'?'air':''} ${s?'s':''} ${on?'on':''} ${p.ap?'ap':''} ${dim?'fade':''}" style="--c:${pc(p)}">${icon(k)}<b>${esc(k=='air'?t(UI.Lg.air):t(p.n))}</b></span>`,()=>tap(p),on?6000:k=='air'?5000:big?4500:p.t=='ref'?1200:1000),t(p.n),sub(p)+(r?`<br>${nm(S.home)}: ${kmt(r[0])}${sep()}${dur(r[1])}`:'')))};
- if(tm)for(const p of tripList())add(p,0,one||p.l=='shop');
+ if(tm)for(const p of tripList())add(p,0,one);
  for(const p of ALL.values())if(S.on.includes(p.l)&&!(tm&&p.l=='trips'))add(p,0,0,one);
  add(ALL.get('x_airport'));
  if((S.on.includes('trips')||tm&&['all','mountain','off'].includes(S.kind))&&map.getZoom()>=9.25)for(const k of PEAKS)pins.addLayer(tip(mk([k[3],k[4]],`<span class="pin s" style="--c:#6B5B45">${icon('trips')}<b>${k[S.lang]} ${nf(k[5])} ${t('m')}</b></span>`,()=>{}),k[S.lang],`${t('peak')}${sep()}${nf(k[5])} ${t('m')}`));
