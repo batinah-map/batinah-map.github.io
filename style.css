@@ -252,3 +252,7 @@ body[data-z="1"] #view,body[data-z="1"] #bar,body[data-z="1"] #card{zoom:1.13}bo
 body[data-z="1"] .lb.tw{font-size:17px}body[data-z="2"] .lb.tw{font-size:19px}
 #sl input{width:100%;font-size:14px;padding:10px;border:1.5px solid #B4C2C1;border-radius:10px}
 @media(max-height:620px){#tools{grid-auto-flow:column}}
+
+/* governorates */
+.rg{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line,#DCE3E2)}.rg .li{flex:1;border:0;gap:12px}.rg small{display:block;line-height:1.5}.rg .ib{flex:none;min-height:44px;padding-inline:12px;border-radius:12px;background:var(--face,#fff);box-shadow:inset 0 1px 0 #fff,0 2px 0 var(--lip,#B4C2C1);font-weight:600}.rg .ib[aria-pressed=true]{background:#14343A;color:#fff;box-shadow:none}
+#layers .rb{--c:#0E5A66;border:0}.nt.on .ib{min-height:36px;font-weight:700}.rn{font-style:normal;font-weight:600;color:#8A4B12}
