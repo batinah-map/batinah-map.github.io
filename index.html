@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نقشهٔ باطنهٔ جنوبی و مسقط</title>
+<meta name="claude:search" content="Interactive trilingual map (Persian, Arabic, English) of South Batinah and Muscat in Oman. Tap a town to see its border, population, climate, government health facilities, driving distances, trips, malls and EV chargers. Compare two home towns against a work town, and find trips by month with elevation profiles. Similar to a relocation guide and off-road trip planner.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" role="application" aria-label="Map"></div>
+<header id="top">
+ <div class="search"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+ <input id="q" type="search" autocomplete="off" enterkeyhint="search"><button id="qx" hidden></button></div>
+ <div id="langs" role="group"></div>
+ <div id="results" hidden></div>
+</header>
+<nav id="layers"></nav>
+<div id="tools"></div>
+<p id="toast" role="status" hidden></p>
+<section id="panel" data-h="half"><button id="grab"><i></i></button><nav id="modes"></nav><div id="view" tabindex="-1"></div></section>
+<script src="leaflet.js"></script>
+<script src="geo.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
