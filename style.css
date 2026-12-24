@@ -200,3 +200,28 @@ select{border:0;background:var(--face);box-shadow:inset 0 1px 0 #fff,0 0 0 1px #
 .vfar .pin.ap:not(.h1):not(.on){background:var(--c);border:1.5px dashed #fff;opacity:.8}.vfar .pin.h1{width:21px;height:21px;box-shadow:0 0 0 1px var(--c),0 2px 3px #0006}.vfar .pin.h1 svg{width:13px;height:13px}
 .nolb .pin:not(.h1):not(.air):not(.on) b{display:none}
 @media(min-width:1000px),(min-width:800px) and (orientation:landscape){#toast{inset-inline:calc(var(--w) + 14px) auto;margin:0;bottom:34px;margin-inline-start:66px}}
+/* ---------- v4: categories, blinking, favourites ---------- */
+.chips button svg{width:17px;height:17px;color:var(--c);vertical-align:-4px;margin-inline-end:6px}.chips [aria-pressed=true] svg{color:#fff}.chips .cd svg{color:#fff;margin:0;vertical-align:0}
+.kinds{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:8px -16px;padding:2px 16px 8px}.kinds button{flex:none;min-height:44px}.kinds [aria-pressed=true]{background:linear-gradient(#ffffff30,#fff0) var(--c)}
+.tr{display:flex;align-items:center;border-top:1px solid var(--line)}.tr .li{border:0;flex:1;gap:11px}.tr .g{flex:1}.tr:hover{background:var(--soft)}.tr .cd{width:36px;height:36px}.tr .cd svg{width:21px;height:21px}
+.hb{flex:none;width:46px;height:48px;display:grid;place-items:center;color:#8A9C9B}.hb svg{width:24px;height:24px}.hb[aria-pressed=true]{color:#C2307A}.hb[aria-pressed=true] path,.fv[aria-pressed=true] path{fill:currentColor}
+.fv svg{width:21px;height:21px;color:#C2307A}
+.cur{background:var(--soft);border-radius:10px}.go2{flex:none;font-style:normal;font-weight:800;font-size:14px;color:#fff;background:var(--dk);border-radius:10px;padding:7px 12px;box-shadow:0 2px 0 var(--dl)}
+.bt.sos{background:linear-gradient(#D9572A,#B53A0A);box-shadow:inset 0 1px 0 #ffffff40,0 3px 0 #7C2606,0 5px 9px #14343a3d}
+.pk{margin:4px 0 10px;padding-inline-start:20px;font-size:15px;line-height:1.75}
+body .pin.big{width:32px;height:32px;border-width:2.5px;z-index:4}body .pin.big svg{display:block;width:19px;height:19px}.vfar .pin.big.pin.big{width:25px;height:25px}.vfar .pin.big.pin.big svg{display:block;width:15px;height:15px}
+.pin.fade{opacity:.38}.pin.fade b{display:none}
+.bk{position:absolute;left:0;top:0}.bk>i{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px;border-radius:50%;border:4px solid var(--c);animation:rg 1.2s ease-out infinite}.bk>i+i{animation-delay:.6s}
+body .bk .pin.pin.big{width:38px;height:38px;animation:bk .6s ease-in-out infinite alternate}body .bk .pin.pin.big svg{display:block;width:22px;height:22px}body .bk .pin.pin b{display:block;font-size:15px;font-weight:800;margin-top:3px}
+@keyframes rg{from{transform:scale(.6);opacity:1}to{transform:scale(1.9);opacity:0}}@keyframes bk{from{opacity:1}to{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.bk *{animation:none!important}}
+@media(min-width:1000px),(min-width:800px) and (orientation:landscape){.kinds{flex-wrap:wrap;overflow:visible;margin:8px 0;padding:0}.kinds button{min-height:40px}}
+#map .pin.big{width:34px;height:34px;border-width:2.5px;border-radius:50%;opacity:1}#map .pin.big svg{display:block;width:20px;height:20px}
+.vfar #map .pin.big{width:27px;height:27px;border-width:2px}.vfar #map .pin.big svg{width:16px;height:16px}
+#map .pin.fade{opacity:.2;box-shadow:none}
+#map .bk .pin.big{width:42px;height:42px}#map .bk .pin.big svg{width:25px;height:25px}
+#map .bk .pin b{display:block}
+#map .pin.big.ap,.vfar #map .pin.big.ap{background:#fff;border:2px dashed var(--c);color:var(--c)}
+#map .bk .pin.big{animation:none}#map .bk .pin.big svg{animation:bk .5s ease-in-out infinite alternate}#map .bk .pin.big{animation:bp .5s ease-in-out infinite alternate}
+#map .bk .pin b{background:#fff;color:var(--c);border-radius:8px;padding:2px 8px;margin-top:5px;text-shadow:none;box-shadow:0 1px 4px #0005}
+@keyframes bp{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-50%,-50%) scale(1.22);box-shadow:0 0 0 7px #fff}}
